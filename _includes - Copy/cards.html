@@ -1,0 +1,3 @@
+<div class="grid">{% assign list = site.games | where: "kind", include.kind %}{% for g in list %}
+<a class="card" href="{{ g.url }}"><span class="icon" style="background:{{ g.color }}">{{ g.icon }}</span><h3>{{ g.title }}</h3><p>{{ g.description }}</p></a>
+{% else %}<p>Our first app is coming soon.</p>{% endfor %}</div>

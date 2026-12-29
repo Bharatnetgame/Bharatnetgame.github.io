@@ -2,5 +2,5 @@
 layout: default
 title: Free Android Games and Apps
 ---
-<h2>Games</h2>{% include cards.html kind="game" %}{% include ad.html pos="middle" %}
+{% include ad.html pos="middle" %}
 <h2>Guides and tips</h2><ul class="posts">{% for p in site.posts limit:5 %}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{% endfor %}</ul>

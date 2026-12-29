@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+{% feed_meta %}
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Hind:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+{% if site.adsense_client != "" %}<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense_client }}" crossorigin="anonymous"></script>{% endif %}
+</head>
+<body>
+<header class="top"><a class="logo" href="/">Bharatnet Games</a>
+<nav><a href="/games/">Games</a><a href="/apps/">Apps</a><a href="/blog/">Blog</a></nav></header>
+<main>{% if page.url == "/" %}{% include hero.html %}{% endif %}
+<div class="wrap side"><div class="content">{{ content }}</div>{% include sidebar.html %}</div></main>
+<footer><a href="/about/">About</a><a href="/privacy/">Privacy Policy</a><a href="/contact/">Contact</a><p>© {{ 'now' | date: "%Y" }} Bharatnet Games</p></footer>
+{% if page.url == "/" %}<script>document.querySelectorAll("a[href]").forEach(a=>{a.target="_blank";a.rel="noopener"})</script>{% endif %}
+</body></html>

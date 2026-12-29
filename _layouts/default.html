@@ -16,4 +16,5 @@
 <main>{% if page.url == "/" %}{% include hero.html %}{% endif %}
 <div class="wrap side"><div class="content">{{ content }}</div>{% include sidebar.html %}</div></main>
 <footer><a href="/about/">About</a><a href="/privacy/">Privacy Policy</a><a href="/contact/">Contact</a><p>© {{ 'now' | date: "%Y" }} Bharatnet Games</p></footer>
+{% if page.url == "/" %}<script>document.querySelectorAll("a[href]").forEach(a=>{a.target="_blank";a.rel="noopener"})</script>{% endif %}
 </body></html>

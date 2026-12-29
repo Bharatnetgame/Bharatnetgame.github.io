@@ -1,0 +1,6 @@
+---
+layout: default
+---
+<article><h1>{{ page.title }}</h1>{% include ad.html pos="top" %}<p>{{ page.description }}</p>
+{% if page.store and page.store != "" %}<a class="btn" href="{{ page.store }}" rel="noopener">Get it on Google Play</a>{% else %}<p>Download link coming soon.</p>{% endif %}
+{% include body.html text=content %}</article>

@@ -1,0 +1,8 @@
+<div id="body">{{ include.text }}</div>
+<template id="mid1">{% include ad.html pos="middle" %}</template><template id="mid2">{% include ad.html pos="middle" %}</template>
+<script>
+(()=>{const box=document.getElementById('body'),p=[...box.querySelectorAll(':scope>p,:scope>ul,:scope>h2')];
+const put=(id,el)=>{const t=document.getElementById(id);if(!t||!el)return;const n=t.content.cloneNode(true);el.after(n)};
+const paras=p.filter(e=>e.tagName==='P');put('mid1',paras[1]);
+if(paras.length>6)put('mid2',paras[Math.floor(paras.length*.6)]);})();
+</script>
