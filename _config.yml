@@ -1,0 +1,15 @@
+title: Bharatnet Games
+description: Free Android games and apps by Bharatnet Games, with how-to-play guides and tips.
+url: "https://bharatnetgame.github.io"
+lang: hi
+timezone: Asia/Kolkata
+email: ""            # अपना public contact email यहाँ लिखें
+adsense_client: ""   # approval के बाद: ca-pub-XXXXXXXXXXXXXXXX
+ad_slot: ""          # AdSense ad unit का slot number
+plugins: [jekyll-seo-tag, jekyll-sitemap, jekyll-feed]
+collections:
+  games: {output: true, permalink: /library/:name/}
+defaults:
+  - {scope: {path: "", type: games}, values: {layout: game}}
+  - {scope: {path: "", type: posts}, values: {layout: page}}
+permalink: /blog/:title/
