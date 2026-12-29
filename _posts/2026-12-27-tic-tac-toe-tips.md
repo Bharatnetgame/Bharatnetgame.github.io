@@ -1,19 +1,23 @@
 ---
-title: "Tic Tac Toe कैसे जीतें: 4 आसान tips"
-description: Tic Tac Toe में हारने से बचने और जीतने के मौके बनाने के आसान तरीके।
+title: "How to Win at Tic Tac Toe: 4 Easy Tips"
+description: Simple ways to avoid losing Tic Tac Toe and to create winning chances.
 ---
-Tic Tac Toe में दोनों खिलाड़ी सही खेलें तो game draw होता है। जीत तब मिलती है जब सामने वाला चूकता है।
+When both players play perfectly, Tic Tac Toe ends in a draw. You win when your opponent slips.
 
-## पहली चाल corner में
-अगर सामने वाला center न ले, तो आप जीत पक्की कर सकते हैं।
+## Start in a corner
 
-## सामने वाला corner से शुरू करे तो center लें
-वरना आप हार सकते हैं।
+If your opponent does not answer in the center, you can force a win.
 
-## पहले जीतें, फिर रोकें
-हर चाल पर देखें कि आपकी line पूरी हो रही है या नहीं, फिर सामने वाले की line रोकें।
+## Take the center against a corner opening
 
-## Fork बनाएँ
-ऐसी चाल चलें जिससे जीत के दो रास्ते एक साथ खुलें। सामने वाला एक ही रोक पाएगा।
+Any other reply lets your opponent force a win.
 
-[यह app देखें](/library/tic-tac-toe-3-board-games/)
+## Win first, then block
+
+On every turn, first check whether you can complete a line. Then stop your opponent's line.
+
+## Create a fork
+
+Make a move that opens two ways to win. Your opponent can block only one.
+
+[See our app](/library/tic-tac-toe-3-board-games/)

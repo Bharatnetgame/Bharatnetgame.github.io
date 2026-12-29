@@ -1,22 +1,6 @@
 ---
 layout: default
-title: Free Android Games और Apps
+title: Free Android Games and Apps
 ---
-<section class="hero"><div><h1>छोटे break के लिए मज़ेदार games</h1><p>हमारे Android games खोजिए, खेलने के तरीके और tips पढ़िए।</p><a class="btn" href="/games/">सारे games देखें</a></div>
-<div><div id="board" aria-label="Tic Tac Toe"></div><p id="msg" aria-live="polite">यहीं खेलिए: पहली चाल आपकी</p></div></section>
-<section class="wrap"><h2>Games</h2>{% include cards.html kind="game" %}{% include ad.html %}
-<h2>Guides और tips</h2><ul class="posts">{% for p in site.posts limit:5 %}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{% endfor %}</ul></section>
-<script>
-const b=document.getElementById('board'),m=document.getElementById('msg');let s;
-const L=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
-const win=p=>L.some(l=>l.every(i=>s[i]===p));
-function end(t){m.textContent=t+' फिर खेलने के लिए किसी खाने को दबाएँ';s.over=true}
-function play(i){if(s.over)return start();if(s[i])return;s[i]='X';draw();if(win('X'))return end('आप जीत गए!');
-const e=[...Array(9).keys()].filter(j=>!s[j]);if(!e.length)return end('Draw!');
-const f=p=>e.find(j=>L.some(l=>l.includes(j)&&l.filter(k=>s[k]===p).length===2));
-s[f('O')??f('X')??(e.includes(4)?4:e[Math.random()*e.length|0])]='O';draw();if(win('O'))end('Computer जीता।')}
-function draw(){[...b.children].forEach((c,i)=>{c.textContent=s[i]||'';c.className=s[i]||''})}
-function start(){s=Array(9).fill('');m.textContent='आपकी चाल';draw()}
-for(let i=0;i<9;i++){const c=document.createElement('button');c.setAttribute('aria-label','खाना '+(i+1));c.onclick=()=>play(i);b.append(c)}
-s=Array(9).fill('');
-</script>
+<h2>Games</h2>{% include cards.html kind="game" %}{% include ad.html pos="middle" %}
+<h2>Guides and tips</h2><ul class="posts">{% for p in site.posts limit:5 %}<li><a href="{{ p.url }}">{{ p.title }}</a></li>{% endfor %}</ul>

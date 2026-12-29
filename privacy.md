@@ -3,10 +3,10 @@ layout: page
 title: Privacy Policy
 permalink: /privacy/
 ---
-यह policy इस website के लिए है। हम इस site पर कोई account या form नहीं रखते।
+This policy covers this website. We have no accounts or forms on this site.
 
-Site GitHub Pages पर host होती है और fonts Google Fonts से आते हैं। ये सेवाएँ IP address जैसी technical जानकारी process कर सकती हैं।
+The site is hosted on GitHub Pages and loads fonts from Google Fonts. These services may process technical data such as your IP address.
 
-विज्ञापन चालू होने पर Google समेत third-party vendors cookies से आपकी पिछली visits के आधार पर ads दिखा सकते हैं। Personalised ads को [Google Ads Settings](https://adssettings.google.com) में बंद किया जा सकता है।
+When ads are active, third-party vendors, including Google, use cookies to serve ads based on your previous visits. You can turn off personalised ads in [Google Ads Settings](https://adssettings.google.com).
 
-सवालों के लिए [Contact](/contact/) page देखें।
+For questions, see our [Contact](/contact/) page.

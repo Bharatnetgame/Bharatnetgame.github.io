@@ -1,0 +1,16 @@
+<section class="hero"><div><h1>Fun games for your short breaks</h1><p>Discover our Android games and read how-to-play guides and tips.</p><a class="btn" href="/games/">See all games</a></div>
+<div><div id="board" aria-label="Tic Tac Toe"></div><p id="msg" aria-live="polite">Play here. You move first.</p></div></section>
+<script>
+const b=document.getElementById('board'),m=document.getElementById('msg');let s;
+const L=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+const win=p=>L.some(l=>l.every(i=>s[i]===p));
+function end(t){m.textContent=t+' Tap any square to play again.';s.over=true}
+function play(i){if(s.over)return start();if(s[i])return;s[i]='X';draw();if(win('X'))return end('You win!');
+const e=[...Array(9).keys()].filter(j=>!s[j]);if(!e.length)return end('Draw!');
+const f=p=>e.find(j=>L.some(l=>l.includes(j)&&l.filter(k=>s[k]===p).length===2));
+s[f('O')??f('X')??(e.includes(4)?4:e[Math.random()*e.length|0])]='O';draw();if(win('O'))end('Computer wins.')}
+function draw(){[...b.children].forEach((c,i)=>{c.textContent=s[i]||'';c.className=s[i]||''})}
+function start(){s=Array(9).fill('');m.textContent='Your move';draw()}
+for(let i=0;i<9;i++){const c=document.createElement('button');c.setAttribute('aria-label','Square '+(i+1));c.onclick=()=>play(i);b.append(c)}
+s=Array(9).fill('');
+</script>

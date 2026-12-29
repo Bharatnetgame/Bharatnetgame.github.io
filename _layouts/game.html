@@ -1,8 +1,6 @@
 ---
 layout: default
 ---
-<div class="wrap side"><article>
-<h1>{{ page.title }}</h1><p class="lead">{{ page.description }}</p>
-{% if page.store and page.store != "" %}<a class="btn" href="{{ page.store }}" rel="noopener">Google Play से download करें</a>{% else %}<p class="soon">Download link जल्द आएगा</p>{% endif %}
-{% include ad.html %}{{ content }}
-</article><aside><div class="stick">{% include ad.html %}</div></aside></div>
+<article><h1>{{ page.title }}</h1>{% include ad.html pos="top" %}<p>{{ page.description }}</p>
+{% if page.store and page.store != "" %}<a class="btn" href="{{ page.store }}" rel="noopener">Get it on Google Play</a>{% else %}<p>Download link coming soon.</p>{% endif %}
+{% include body.html text=content %}</article>

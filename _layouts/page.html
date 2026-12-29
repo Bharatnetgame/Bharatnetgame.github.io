@@ -1,7 +1,4 @@
 ---
 layout: default
 ---
-<div class="wrap {% if page.collection == 'posts' %}side{% endif %}">
-<article><h1>{{ page.title }}</h1>{% if page.collection == 'posts' %}{% include ad.html %}{% endif %}{{ content }}</article>
-{% if page.collection == 'posts' %}<aside><div class="stick">{% include ad.html %}</div></aside>{% endif %}
-</div>
+<article><h1>{{ page.title }}</h1>{% if page.collection == "posts" %}{% include ad.html pos="top" %}{% include body.html text=content %}{% else %}{{ content }}{% endif %}</article>
